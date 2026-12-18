@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+pv_*.jpg
+_main.mp4
+_vo.wav
+_covered.mp4
+_cover_overlay.png
+raw.mp4
